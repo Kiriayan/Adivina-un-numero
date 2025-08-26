@@ -31,4 +31,4 @@ El programa proporciona pistas en cada intento indicando si el número ingresado
 
 1. Clona este repositorio:
    ```bash
-   git clone https://github.com/Kiriayan/Adivina-el-numero.git
+   git clone https://github.com/Kiriayan/Adivina-un-numero.git
